@@ -111,7 +111,7 @@
       ctx.globalAlpha = 0.95; ctx.fillStyle = col.t; ctx.fillText(n.label, n.x, n.y + 1);
     }
     ctx.globalAlpha = 1;
-    requestAnimationFrame(frame);
+    if (!reduce) requestAnimationFrame(frame);
   }
 
   function pos(e) { const r = canvas.getBoundingClientRect(), t = e.touches ? e.touches[0] : e; return { x: t.clientX - r.left, y: t.clientY - r.top }; }
@@ -120,7 +120,7 @@
   hero.addEventListener('click', e => { if (!e.target.closest('a,button')) for (let i = 0; i < 3; i++) setTimeout(() => send(nodes[0]), i * 150); });
 
   new IntersectionObserver(([en]) => { const was = running; running = en.isIntersecting; if (running && !was) requestAnimationFrame(frame); }).observe(hero);
-  addEventListener('resize', layout);
+  addEventListener('resize', () => { layout(); if (reduce) requestAnimationFrame(frame); });
   layout();
-  if (!reduce) requestAnimationFrame(frame);
+  requestAnimationFrame(frame);
 })();

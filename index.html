@@ -1,253 +1,313 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ajitkumar Verma | .NET Software Engineer</title>
   <meta name="description" content="Portfolio of Ajitkumar Verma, a .NET Software Engineer with 5+ years building enterprise web apps with ASP.NET Core, Web API, Microservices and SQL Server.">
+  <link rel="canonical" href="https://www.vistavya.com/ajitkumar/">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Ajitkumar Verma | .NET Software Engineer">
+  <meta property="og:description" content="Enterprise .NET and Azure work, and the websites and apps built at Vistavya Tech.">
+  <meta property="og:url" content="https://www.vistavya.com/ajitkumar/">
+  <link rel="icon" href="images/icon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/style.css?v=3">
+  <script>
+    document.documentElement.className = 'js'
+    // Before the first paint: the visitor's own choice, else dark.
+    document.documentElement.dataset.theme = 'dark'
+    try { document.documentElement.dataset.theme = localStorage.getItem('portfolio-theme') || 'dark' } catch {}
+  </script>
 </head>
 <body>
-  <div class="scroll-progress" id="progress"></div>
+  <a class="skip" href="#about">Skip to content</a>
+  <div class="progress" aria-hidden="true"></div>
   <div class="bg-fx" aria-hidden="true"><i></i><i></i><i></i></div>
-  <div class="cursor-glow" id="glow" aria-hidden="true"></div>
-
-  <header class="nav" id="nav">
-    <a href="#home" class="logo">AV<span>.</span></a>
-    <nav>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <header class="top">
+    <a class="logo" href="#home" aria-label="Ajitkumar Verma, home">AV<span>.</span></a>
+    <nav class="links" id="links" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#vistavya">Vistavya Tech</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
     </nav>
-    <div class="nav-actions">
-      <button class="icon-btn" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">◐</button>
-      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+    <div class="tools">
+      <button class="round theme" type="button" aria-label="Dark mode" title="Toggle theme">◐</button>
+      <button class="round menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="links">☰</button>
     </div>
   </header>
 
-  <!-- HERO -->
-  <section class="hero" id="home">
-    <canvas id="particles"></canvas>
-    <div class="hero-inner">
-      <h1>Hi, I'm <span class="grad">Ajitkumar Verma</span></h1>
-      <h2 class="typing"><span id="typed"></span><span class="caret">|</span></h2>
-      <p class="lead">5+ years building scalable enterprise applications with ASP.NET Core, Microservices and Azure (Functions, Service Bus, Azure SQL) — clean, maintainable and shipped with CI/CD.</p>
-      <div class="cta">
-        <a href="#projects" class="btn primary">View my work</a>
-        <a href="#contact" class="btn ghost">Get in touch</a>
-        <a href="resume.html" class="btn ghost" target="_blank">View / Download CV ↓</a>
-      </div>
-      <p class="hint mono"></p>
-    </div>
-    <a href="#about" class="scroll-down" aria-label="Scroll down"><span></span></a>
-  </section>
-
   <main>
-    <!-- ABOUT -->
-    <section id="about" class="section">
-      <div class="container">
-        <h3 class="title reveal"><span class="mono">01.</span> About me</h3>
-        <div class="about-grid">
+    <section class="hero" id="home">
+      <canvas id="particles" aria-hidden="true"></canvas>
+      <div class="hero-inner">
+        <h1>Hi, I'm <span class="grad">Ajitkumar Verma</span></h1>
+        <p class="typing" aria-hidden="true"><span id="typed">.NET Software Engineer</span><span class="caret">|</span></p>
+        <p class="lead">5+ years building scalable enterprise applications with ASP.NET Core, Microservices and Azure (Functions, Service Bus, Azure SQL) — clean, maintainable and shipped with CI/CD.</p>
+        <div class="cta">
+          <a href="#projects" class="btn primary">View my work</a>
+          <a href="#contact" class="btn ghost">Get in touch</a>
+          <a href="resume.html" class="btn ghost" target="_blank">View / Download CV ↓</a>
+        </div>
+      </div>
+      <a href="#about" class="scroll-down" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="head reveal">
+          <p class="kicker">About me</p>
+          <h2>Backend work that <span class="grad">stays maintainable</span></h2>
+        </div>
+        <div class="about">
           <div class="reveal">
-            <p>Experienced .NET Developer with <strong>5+ years</strong> of hands-on experience developing and maintaining enterprise-level web applications using ASP.NET Core, MVC, Web API, C#, LINQ, Entity Framework, SQL Server and Microservices architecture. Currently building new APIs, Azure Functions and Service Bus workflows on Azure for the Macmarts V2 ResourceVue project.</p>
-            <p>Proficient in JavaScript, jQuery, AJAX, Bootstrap and frontend development, with strong CI/CD and version control practices using Azure DevOps and Git. I enjoy collaborating in Agile teams to solve real-world business problems and I'm always eager to learn and deliver high-quality, maintainable code.</p>
-            <p>Exploring new technologies keeps my toolbox growing — and makes me more productive and efficient.</p>
-            <ul class="facts mono">
-              <li>📍 Kurla, Mumbai, India</li>
-              <li>💼 Software Developer @ Rigved Technology Pvt. Ltd.</li>
-              <li>🛒 Current client: Macmarts — V2 ResourceVue</li>
-              <li>🎓 B.Sc. IT — R. J. College</li>
+            <p>I am a .NET developer with 5+ years of hands-on experience developing and maintaining enterprise-level web applications using ASP.NET Core, MVC, Web API, C#, LINQ, Entity Framework, SQL Server and Microservices architecture. Currently I build new APIs, Azure Functions and Service Bus workflows on Azure for the Macmarts V2 ResourceVue project.</p>
+            <p>I also work with JavaScript, jQuery, AJAX and Bootstrap, with strong CI/CD and version control practices using Azure DevOps and Git. I enjoy collaborating in Agile teams to solve real-world business problems, and I am always eager to learn.</p>
+            <p>Exploring new technologies keeps my toolbox growing, and makes me more productive and efficient.</p>
+            <ul class="facts">
+              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.500 7-11.500a7 7 0 0 0-14 0C5 14.500 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg>Kurla, Mumbai, India</li>
+              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2.500"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 12h18"/></svg>Software Developer at Rigved Technology Pvt. Ltd.</li>
+              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3L5 13h6l-1 8 8-10h-6z"/></svg><span>Current client: <b>Macmarts</b>, V2 ResourceVue</span></li>
+              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.500h.01M10 6.500h.01"/></svg><span>Building websites and apps at <a href="#vistavya">Vistavya Tech</a></span></li>
+              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11.500V16c3 2.500 9 2.500 12 0v-4.500"/></svg>B.Sc. IT, R. J. College</li>
             </ul>
           </div>
           <div class="stats reveal">
-            <div class="stat"><b data-count="5" data-suffix="+">0</b><span>Years experience</span></div>
-            <div class="stat"><b data-count="5" data-suffix="+">0</b><span>Major products built</span></div>
-            <div class="stat"><b data-count="3">0</b><span>Companies</span></div>
-            <div class="stat"><b data-count="20" data-suffix="+">0</b><span>Technologies used</span></div>
+            <div class="stat raised"><b><span class="grad" data-count="5">5+</span></b><span>Years of experience</span></div>
+            <div class="stat raised"><b><span class="grad" data-count="5">5+</span></b><span>Major products built</span></div>
+            <div class="stat raised"><b><span class="grad" data-count="3">3</span></b><span>Companies</span></div>
+            <div class="stat raised"><b><span class="grad" data-count="20">20+</span></b><span>Technologies used</span></div>
           </div>
         </div>
+        <ul class="four">
+          <li class="card tone-1 reveal"><span class="tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.500h.01M7 16.500h.01"/></svg></span><h3>Backend engineering</h3><p>REST APIs, middleware, JWT security, logging and robust error handling in ASP.NET Core.</p></li>
+          <li class="card tone-5 reveal"><span class="tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2.500"/><circle cx="5" cy="18" r="2.500"/><circle cx="19" cy="18" r="2.500"/><path d="M11 7.300L6.200 15.700M13 7.300l4.800 8.400M7.500 18h9"/></svg></span><h3>Microservices</h3><p>Independently deployable services with Dapper-optimised data access and clean boundaries.</p></li>
+          <li class="card tone-3 reveal"><span class="tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 19a5 5 0 1 1 .9-9.900A6 6 0 0 1 19.500 11 4 4 0 0 1 18 19z"/></svg></span><h3>Azure cloud</h3><p>Azure Functions, Service Bus messaging and Azure databases powering event-driven services.</p></li>
+          <li class="card tone-2 reveal"><span class="tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5.300M20 12a8 8 0 0 1-14 5.300M18 3v4h-4M6 21v-4h4"/></svg></span><h3>DevOps and CI/CD</h3><p>Automated build, test and deployment pipelines on Azure DevOps with Git-based workflows.</p></li>
+        </ul>
+      </div>
+    </section>
 
-        <div class="cards3">
-          <div class="card reveal"><div class="ico">⚙️</div><h4>Backend Engineering</h4><p>REST APIs, middleware, JWT security, logging and robust error handling in ASP.NET Core.</p></div>
-          <div class="card reveal"><div class="ico">🧩</div><h4>Microservices</h4><p>Independently deployable services with Dapper-optimised data access and clean boundaries.</p></div>
-          <div class="card reveal"><div class="ico">☁️</div><h4>Azure Cloud</h4><p>Azure Functions, Service Bus messaging and Azure databases powering event-driven services.</p></div>
-          <div class="card reveal"><div class="ico">🚀</div><h4>DevOps &amp; CI/CD</h4><p>Automated build, test and deployment pipelines on Azure DevOps with Git-based workflows.</p></div>
+    <section id="skills">
+      <div class="wrap">
+        <div class="head reveal">
+          <p class="kicker">Skills</p>
+          <h2>Skills <span class="grad">and tools</span></h2>
+        </div>
+        <ul class="skills">
+          <li class="card tone-1 reveal"><header><span class="tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg></span><h3>Languages</h3></header><ul class="chips"><li>C#</li><li>SQL</li><li>JavaScript</li><li>HTML5</li></ul></li>
+          <li class="card tone-3 reveal"><header><span class="tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 19a5 5 0 1 1 .9-9.900A6 6 0 0 1 19.500 11 4 4 0 0 1 18 19z"/></svg></span><h3>Azure</h3></header><ul class="chips"><li>Azure Functions</li><li>Azure Service Bus</li><li>Azure SQL</li><li>Azure DevOps</li></ul></li>
+          <li class="card tone-5 reveal"><header><span class="tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5.500" rx="8" ry="3"/><path d="M4 5.500v13c0 1.700 3.600 3 8 3s8-1.300 8-3v-13M4 12c0 1.700 3.600 3 8 3s8-1.300 8-3"/></svg></span><h3>Databases</h3></header><ul class="chips"><li>SQL Server</li><li>PostgreSQL</li></ul></li>
+          <li class="card tone-2 reveal"><header><span class="tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.500h.01M7 16.500h.01"/></svg></span><h3>Frameworks</h3></header><ul class="chips"><li>ASP.NET MVC</li><li>.NET Core</li><li>Web API</li><li>Entity Framework</li><li>Dapper</li></ul></li>
+          <li class="card tone-4 reveal"><header><span class="tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.500h.01M10 6.500h.01"/></svg></span><h3>Frontend and tools</h3></header><ul class="chips"><li>jQuery</li><li>AJAX</li><li>Bootstrap</li><li>HTML5 / CSS3</li><li>Visual Studio</li><li>Postman</li><li>Git</li><li>Bitbucket</li></ul></li>
+          <li class="card tone-1 reveal"><header><span class="tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2.500"/><circle cx="5" cy="18" r="2.500"/><circle cx="19" cy="18" r="2.500"/><path d="M11 7.300L6.200 15.700M13 7.300l4.800 8.400M7.500 18h9"/></svg></span><h3>Concepts</h3></header><ul class="chips"><li>REST API</li><li>Microservices</li><li>LINQ</li><li>JWT authentication</li><li>CI/CD</li><li>Agile</li><li>Middleware</li><li>Problem solving</li><li>Data structures and algorithms</li><li>Testing and debugging</li></ul></li>
+        </ul>
+        <div class="strengths raised reveal">
+          <h3>Core strengths</h3>
+          <div class="bars">
+          <div class="bar" style="--v:92%"><span>ASP.NET Core / MVC / Web API</span><i aria-hidden="true"><u></u></i></div>
+          <div class="bar" style="--v:90%"><span>C# and LINQ</span><i aria-hidden="true"><u></u></i></div>
+          <div class="bar" style="--v:85%"><span>SQL Server and Dapper</span><i aria-hidden="true"><u></u></i></div>
+          <div class="bar" style="--v:82%"><span>Azure Functions and Service Bus</span><i aria-hidden="true"><u></u></i></div>
+          <div class="bar" style="--v:80%"><span>Azure DevOps CI/CD</span><i aria-hidden="true"><u></u></i></div>
+          <div class="bar" style="--v:75%"><span>JavaScript / jQuery / AJAX</span><i aria-hidden="true"><u></u></i></div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- SKILLS -->
-    <section id="skills" class="section alt">
-      <div class="container">
-        <h3 class="title reveal"><span class="mono">02.</span> Skills &amp; tools</h3>
-        <div class="filters reveal" id="filters">
-          <button class="chip active" data-f="all">All</button>
-          <button class="chip" data-f="lang">Languages</button>
-          <button class="chip" data-f="fw">Frameworks</button>
-          <button class="chip" data-f="fe">Frontend</button>
-          <button class="chip" data-f="cloud">Azure</button>
-          <button class="chip" data-f="db">Database</button>
-          <button class="chip" data-f="tool">Tools</button>
-          <button class="chip" data-f="concept">Concepts</button>
+    <section id="experience">
+      <div class="wrap">
+        <div class="head reveal">
+          <p class="kicker">Experience</p>
+          <h2>Where I have <span class="grad">worked</span></h2>
         </div>
-        <div class="skill-grid" id="skillGrid"></div>
-
-        <div class="bars reveal">
-          <h4>Core strengths</h4>
-          <div class="bar" data-v="92"><label>ASP.NET Core / MVC / Web API</label><i><u></u></i></div>
-          <div class="bar" data-v="90"><label>C# &amp; LINQ</label><i><u></u></i></div>
-          <div class="bar" data-v="85"><label>SQL Server &amp; Dapper</label><i><u></u></i></div>
-          <div class="bar" data-v="82"><label>Azure Functions &amp; Service Bus</label><i><u></u></i></div>
-          <div class="bar" data-v="80"><label>Azure DevOps CI/CD</label><i><u></u></i></div>
-          <div class="bar" data-v="75"><label>JavaScript / jQuery / AJAX</label><i><u></u></i></div>
-        </div>
-
-        <div class="primary-skills reveal">
-          <span>🧠 Problem solving</span><span>📐 Data Structures &amp; Algorithms</span><span>🐞 Testing &amp; Debugging</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- EXPERIENCE -->
-    <section id="experience" class="section">
-      <div class="container">
-        <h3 class="title reveal"><span class="mono">03.</span> Work experience</h3>
-        <div class="timeline">
-          <div class="t-item reveal">
-            <div class="t-dot"></div>
-            <div class="t-card">
-              <div class="t-head"><h4>Software Developer</h4><span class="date mono">Jul 2025 – Present</span></div>
-              <p class="company">Rigved Technology Pvt. Ltd. · Client: Macmarts</p>
-              <h5>V2 ResourceVue</h5>
+        <ol class="jobs">
+          <li class="tone-1">
+            <div class="job-side reveal">
+              <p class="when">Jul 2025 – Present</p>
+              <h3>Rigved Technology Pvt. Ltd.</h3>
+              <p>Software Developer</p>
+              <p class="client">Client: Macmarts</p>
+            </div>
+            <div class="job-main reveal">
+              <h4>V2 ResourceVue</h4>
               <p>Working on V2 ResourceVue, a resource management service for the Macmarts engagement. I mostly build new backend capabilities: designing and shipping new APIs, event-driven workflows on Azure Functions and Azure Service Bus, Azure database design, and microservices that scale and deploy independently.</p>
-              <ul class="bullets">
+              <ul class="dots">
                 <li>Create new REST APIs and microservices in .NET for the ResourceVue platform</li>
                 <li>Build serverless background processing with Azure Functions</li>
                 <li>Use Azure Service Bus (queues/topics) for reliable, decoupled messaging between services</li>
                 <li>Design and work with Azure databases for resource and allocation data</li>
               </ul>
-              <div class="tags"><span>.NET</span><span>Web API</span><span>Azure Functions</span><span>Azure Service Bus</span><span>Azure SQL</span><span>Microservices</span></div>
+              <ul class="chips"><li>.NET</li><li>Web API</li><li>Azure Functions</li><li>Azure Service Bus</li><li>Azure SQL</li><li>Microservices</li></ul>
             </div>
-          </div>
-          <div class="t-item reveal">
-            <div class="t-dot"></div>
-            <div class="t-card">
-              <div class="t-head"><h4>Software Engineer</h4><span class="date mono">Mar 2024 – Jun 2025</span></div>
-              <p class="company">Templetec Infosolutions · Client: Edelweiss</p>
-              <h5>OEMS — Outsource Employee Management System</h5>
-              <p>Engineered a robust platform to manage outsourced employees' complete lifecycle — onboarding, attendance and reporting — using .NET Core, MVC and RESTful Web APIs. Integrated with the internal HRMS for real-time updates and compliance tracking.</p>
-              <h5>ESOP &amp; SAR Management System</h5>
+          </li>
+          <li class="tone-5">
+            <div class="job-side reveal">
+              <p class="when">Mar 2024 – Jun 2025</p>
+              <h3>Templetec Infosolutions</h3>
+              <p>Software Engineer</p>
+              <p class="client">Client: Edelweiss</p>
+            </div>
+            <div class="job-main reveal">
+              <h4>OEMS: Outsource Employee Management System</h4>
+              <p>Engineered a robust platform to manage outsourced employees' complete lifecycle (onboarding, attendance and reporting) using .NET Core, MVC and RESTful Web APIs. Integrated with the internal HRMS for real-time updates and compliance tracking.</p>
+              <h4>ESOP &amp; SAR Management System</h4>
               <p>Developed enterprise-level ESOP and SAR applications to manage stock grants and performance-based rights. Built with ASP.NET Core Web API in a Microservices architecture so each service deploys independently, with SQL Server + Dapper for lightweight, optimised data access and Azure DevOps CI/CD pipelines.</p>
-              <div class="tags"><span>.NET Core</span><span>MVC</span><span>Web API</span><span>Microservices</span><span>Dapper</span><span>SQL Server</span><span>Azure DevOps</span></div>
+              <ul class="chips"><li>.NET Core</li><li>MVC</li><li>Web API</li><li>Microservices</li><li>Dapper</li><li>SQL Server</li><li>Azure DevOps</li></ul>
             </div>
-          </div>
-          <div class="t-item reveal">
-            <div class="t-dot"></div>
-            <div class="t-card">
-              <div class="t-head"><h4>Software Developer</h4><span class="date mono">Sep 2021 – Mar 2024</span></div>
-              <p class="company">Equitec Technology for Finance</p>
-              <h5>Dreams Equity Research — Equibase (Microsoft Office Add-ins)</h5>
+          </li>
+          <li class="tone-2">
+            <div class="job-side reveal">
+              <p class="when">Sep 2021 – Mar 2024</p>
+              <h3>Equitec Technology for Finance</h3>
+              <p>Software Developer</p>
+              
+            </div>
+            <div class="job-main reveal">
+              <h4>Dreams Equity Research: Equibase (Microsoft Office Add-ins)</h4>
               <p>Worked on the base product used by investment and equity research firms. Built Microsoft Office Add-ins (Addin Express), the Control Panel and the Research Portal (ASP.NET MVC). Created a dynamic engine converting Word-based research reports into live web pages, plus a centralized API layer with ASP.NET Web API and Dapper for data sharing across modules.</p>
-              <h5>HRMS Web Application</h5>
+              <h4>HRMS Web Application</h4>
               <p>Developed and maintained high-performance ASP.NET Core MVC applications with Dapper as the data layer. Handled the full SDLC from requirements to deployment, automated deployment/testing with Azure DevOps, and implemented JWT security, error handling and logging. Managed branching and pull requests through Azure Repos.</p>
-              <div class="tags"><span>ASP.NET MVC</span><span>Web API</span><span>Office Add-ins</span><span>JWT</span><span>Azure Repos</span><span>Dapper</span></div>
+              <ul class="chips"><li>ASP.NET MVC</li><li>Web API</li><li>Office Add-ins</li><li>JWT</li><li>Azure Repos</li><li>Dapper</li></ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <div class="head reveal">
+          <p class="kicker">Projects</p>
+          <h2>Featured <span class="grad">projects</span></h2>
+        </div>
+        <ul class="projects">
+          <li class="card tone-1 tilt reveal"><span class="tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3L5 13h6l-1 8 8-10h-6z"/></svg></span><p class="status live">Macmarts, current</p><h3>V2 ResourceVue</h3><p>Resource management service built as new APIs and microservices, with Azure Functions for background processing, Azure Service Bus for reliable messaging between services, and Azure databases for data storage.</p><ul class="chips"><li>Azure Functions</li><li>Service Bus</li><li>Azure SQL</li><li>Microservices</li><li>Web API</li></ul></li>
+          <li class="card tone-5 tilt reveal"><span class="tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.500"/><path d="M2.500 20c.5-4 3-6 6.500-6s6 2 6.500 6M16 5a3.500 3.500 0 0 1 0 6.500M18 14.500c2 .8 3.200 2.700 3.500 5.500"/></svg></span><p class="status">Edelweiss</p><h3>OEMS</h3><p>Outsourced employee lifecycle management: onboarding, attendance and reporting with real-time HRMS integration and compliance tracking.</p><ul class="chips"><li>.NET Core</li><li>MVC</li><li>REST</li></ul></li>
+          <li class="card tone-3 tilt reveal"><span class="tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M6 16l4-5 3.500 3L20 6M15 6h5v5"/></svg></span><p class="status">Edelweiss</p><h3>ESOP &amp; SAR Platform</h3><p>Microservices-based system for stock grants and performance-based rights, deployed independently via Azure DevOps pipelines.</p><ul class="chips"><li>Microservices</li><li>Dapper</li><li>CI/CD</li></ul></li>
+          <li class="card tone-2 tilt reveal"><span class="tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l5 5v13H6zM14 3v5h5M9 13h7M9 17h5"/></svg></span><p class="status">Equitec</p><h3>Equibase Office Add-ins</h3><p>Add-in suite, control panel and research portal that turns Word research reports into live, dynamic web pages.</p><ul class="chips"><li>ASP.NET MVC</li><li>Office Add-ins</li><li>Web API</li></ul></li>
+          <li class="card tone-4 tilt reveal"><span class="tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.500 8-8 9.500C7.500 20 4 17 4 12V6zM9 12l2.200 2.200L15.500 10"/></svg></span><p class="status">Equitec</p><h3>HRMS Web App</h3><p>High-performance HR platform with JWT security, centralized logging and full SDLC ownership.</p><ul class="chips"><li>ASP.NET Core</li><li>JWT</li><li>Dapper</li></ul></li>
+        </ul>
+        <p class="aside reveal">These are client and enterprise projects, so the source code is private. I am happy to walk through the architecture on a call.</p>
+      </div>
+    </section>
+
+    <!-- The company. Keep this in step with https://www.vistavya.com/ -->
+    <section id="vistavya">
+      <div class="wrap">
+        <div class="head reveal">
+          <p class="kicker">Vistavya Tech</p>
+          <h2>Websites and apps, <span class="grad">built with my team</span></h2>
+          <p class="intro">Alongside enterprise work I am the main contact at Vistavya Tech, a small software team that builds websites, apps and cloud systems for people and businesses.</p>
+        </div>
+        <div class="studio frame reveal">
+          <div>
+            <a class="brand" href="https://www.vistavya.com/" target="_blank" rel="noopener"><img src="images/vistavya.svg" alt="" width="52" height="52"><span>Vistavya Tech<small>www.vistavya.com</small></span></a>
+            <h3>Software that does the work for your business.</h3>
+            <p>Vistavya begins with <i>vista</i>, a wide view of what lies ahead. We look at where you want to go, agree a plan, show you working parts early, then launch on your own domain and support it.</p>
+            <div class="actions">
+              <a class="btn primary" href="https://www.vistavya.com/" target="_blank" rel="noopener">Visit the website <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              <a class="btn ghost" href="https://splityaari.vistavya.com" target="_blank" rel="noopener">Open SplitYaari</a>
             </div>
           </div>
+          <figure>
+            <img src="images/splityaari.svg" alt="Example of a phone screen showing shared expenses" width="300" height="420">
+            <figcaption>SplitYaari, live now: split trip and group expenses and settle up.</figcaption>
+          </figure>
+        </div>
+        <h3 class="sub reveal">Websites we make</h3>
+        <ul class="makes">
+          <li class="card tone-1 reveal"><span class="tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="1.500"/><path d="M2 19h20"/><circle cx="12" cy="9" r="2"/><path d="M8.500 15c.5-2 2-3 3.500-3s3 1 3.500 3"/></svg></span><h4>Portfolio websites</h4><p>One smart link that shows who you are and what you have done.</p></li>
+          <li class="card tone-4 reveal"><span class="tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="14" r="6"/><circle cx="15" cy="14" r="6"/><path d="M12 5.500c-1-2-4-1-3 .5l3 2.500 3-2.500c1-1.500-2-2.500-3-.5z"/></svg></span><h4>Wedding websites</h4><p>A digital invitation your guests can open on any phone.</p></li>
+          <li class="card tone-5 reveal"><span class="tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V4h9v17M13 9h7v12M2 21h20M7 8h3M7 12h3M7 16h3M16 13h1M16 17h1"/></svg></span><h4>Business websites</h4><p>Static or dynamic websites that bring you enquiries.</p></li>
+          <li class="card tone-2 reveal"><span class="tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4h4l9 5V5l-9 5zM19 9a4 4 0 0 1 0 6M7 14l1.500 6h3L10 14"/></svg></span><h4>Advertisement websites</h4><p>A single page for an offer, launch or campaign.</p></li>
+        </ul>
+        <h3 class="sub reveal">What else we do</h3>
+        <ul class="offer raised reveal">
+          <li><b>Web applications</b><p>Portals, dashboards and internal tools with React and .NET.</p></li>
+          <li><b>Mobile apps</b><p>Android apps from the same code as the website, prepared for Google Play.</p></li>
+          <li><b>Microservices and APIs</b><p>REST APIs and services split by business area.</p></li>
+          <li><b>SQL Server databases</b><p>Design, stored procedures, reports and tuning.</p></li>
+          <li><b>Azure cloud</b><p>App Service, Static Web Apps, Azure SQL, domains and certificates.</p></li>
+          <li><b>Azure DevOps</b><p>Pipelines that build, test and release for you.</p></li>
+          <li><b>Your own domain</b><p>Set up with HTTPS, light and quick to open.</p></li>
+          <li><b>Support</b><p>Fixes, upgrades, monitoring and backups after launch.</p></li>
+        </ul>
+        <h3 class="sub reveal">Products on the way</h3>
+        <ul class="next">
+          <li class="raised lift tone-5 reveal"><p class="status">Upcoming</p><h4>FitFlowGym</h4><p>Members, attendance, classes, payroll and renewals for a gym or fitness centre.</p></li>
+          <li class="raised lift tone-4 reveal"><p class="status">Upcoming</p><h4>Beauty Parlour</h4><p>Online booking, day calendar and GST billing for a ladies beauty parlour.</p></li>
+          <li class="raised lift tone-1 reveal"><p class="status">Upcoming</p><h4>DineOps</h4><p>Tables, kitchen tickets, billing and stock for one restaurant branch or many.</p></li>
+          <li class="raised lift tone-2 reveal"><p class="status">Upcoming</p><h4>FreshCart</h4><p>An online market for fresh produce from many shops, with order tracking.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="wrap">
+        <div class="head reveal">
+          <p class="kicker">Education</p>
+          <h2>Education <span class="grad">and learning</span></h2>
+        </div>
+        <ul class="edu">
+          <li class="card tone-1 reveal"><b>2020</b><h3>B.Sc. Information Technology</h3><p>R. J. College</p></li>
+          <li class="card tone-3 reveal"><b>2017</b><h3>H.S.C</h3><p>R. J. College</p></li>
+          <li class="card tone-5 reveal"><b>2015</b><h3>S.S.C</h3><p>Swami Vivekanand Vidhalaya</p></li>
+        </ul>
+        <div class="exploring reveal">
+          <h3>Currently exploring</h3>
+          <ul class="chips"><li>Cloud-native .NET</li><li>Docker and Kubernetes</li><li>Clean Architecture</li><li>Durable Functions</li><li>System design</li></ul>
         </div>
       </div>
     </section>
 
-    <!-- PROJECTS -->
-    <section id="projects" class="section alt">
-      <div class="container">
-        <h3 class="title reveal"><span class="mono">04.</span> Featured projects</h3>
-        <div class="proj-grid">
-          <article class="project reveal featured">
-            <span class="badge">Macmarts · Current</span>
-            <h4>V2 ResourceVue</h4>
-            <p>Resource management service built as new APIs and microservices, with Azure Functions for background processing, Azure Service Bus for reliable messaging between services, and Azure databases for data storage.</p>
-            <div class="tags"><span>Azure Functions</span><span>Service Bus</span><span>Azure SQL</span><span>Microservices</span><span>Web API</span></div>
-          </article>
-          <article class="project reveal">
-            <span class="badge">Edelweiss</span>
-            <h4>OEMS</h4>
-            <p>Outsourced employee lifecycle management: onboarding, attendance and reporting with real-time HRMS integration and compliance tracking.</p>
-            <div class="tags"><span>.NET Core</span><span>MVC</span><span>REST</span></div>
-          </article>
-          <article class="project reveal">
-            <span class="badge">Edelweiss</span>
-            <h4>ESOP &amp; SAR Platform</h4>
-            <p>Microservices-based system for stock grants and performance-based rights, deployed independently via Azure DevOps pipelines.</p>
-            <div class="tags"><span>Microservices</span><span>Dapper</span><span>CI/CD</span></div>
-          </article>
-          <article class="project reveal">
-            <span class="badge">Equitec</span>
-            <h4>Equibase Office Add-ins</h4>
-            <p>Add-in suite, control panel and research portal that turns Word research reports into live, dynamic web pages.</p>
-            <div class="tags"><span>ASP.NET MVC</span><span>Office Add-ins</span><span>Web API</span></div>
-          </article>
-          <article class="project reveal">
-            <span class="badge">Equitec</span>
-            <h4>HRMS Web App</h4>
-            <p>High-performance HR platform with JWT security, centralized logging and full SDLC ownership.</p>
-            <div class="tags"><span>ASP.NET Core</span><span>JWT</span><span>Dapper</span></div>
-          </article>
+    <section id="contact">
+      <div class="wrap contact-grid">
+        <div class="reveal">
+          <p class="kicker">Contact</p>
+          <h2>Let's <span class="grad">work together</span></h2>
+          <p class="intro">Have an opportunity, a project or a website to build? Write or call.</p>
+          <ul class="contact-list">
+            <li><a class="raised" href="mailto:ajitkumarkurmi1999@gmail.com"><span class="tile tone-1"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.500"/><path d="M4 7.500l8 6 8-6"/></svg></span><div><small>Email</small><b>ajitkumarkurmi1999@gmail.com</b></div></a></li>
+            <li><a class="raised" href="tel:+918652434558"><span class="tile tone-5"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h3l2 5-2.500 1.500a11 11 0 0 0 6 6L16 13l5 2v3a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3z"/></svg></span><div><small>Phone</small><b>+91 86524 34558</b></div></a></li>
+            <li><a class="raised" href="tel:+917021810853"><span class="tile tone-2"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h3l2 5-2.500 1.500a11 11 0 0 0 6 6L16 13l5 2v3a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3z"/></svg></span><div><small>Second phone</small><b>+91 70218 10853</b></div></a></li>
+            <li><a class="raised" href="https://www.linkedin.com/in/ajitkumar-verma-476310240/" target="_blank" rel="noopener"><span class="tile tone-3"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 6 .4l3-3a4 4 0 0 0-5.700-5.700L12 7M14 10a4 4 0 0 0-6-.4l-3 3a4 4 0 0 0 5.700 5.700L12 17"/></svg></span><div><small>LinkedIn</small><b>Connect on LinkedIn</b></div></a></li>
+          </ul>
         </div>
-        <p class="note reveal">Client/enterprise projects — source code is private. Happy to walk through architecture on a call.</p>
-      </div>
-    </section>
-
-    <!-- EDUCATION + LEARNING -->
-    <section id="education" class="section">
-      <div class="container">
-        <h3 class="title reveal"><span class="mono">05.</span> Education &amp; learning</h3>
-        <div class="edu-grid">
-          <div class="edu reveal"><span class="year mono">2020</span><h4>B.Sc. Information Technology</h4><p>R. J. College</p></div>
-          <div class="edu reveal"><span class="year mono">2017</span><h4>H.S.C</h4><p>R. J. College</p></div>
-          <div class="edu reveal"><span class="year mono">2015</span><h4>S.S.C</h4><p>Swami Vivekanand Vidhalaya</p></div>
-        </div>
-        <div class="learning reveal">
-          <h4>Currently exploring</h4>
-          <div class="tags big"><span>Cloud-native .NET</span><span>Docker &amp; Kubernetes</span><span>Clean Architecture</span><span>Durable Functions</span><span>System Design</span></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section id="contact" class="section alt">
-      <div class="container narrow">
-        <h3 class="title reveal"><span class="mono">06.</span> Let's work together</h3>
-        <p class="reveal center">Have an opportunity, a project or just want to say hi? My inbox is always open.</p>
-        <div class="contact-cards reveal">
-          <a href="mailto:ajitkumarkurmi1999@gmail.com">✉️ <span>ajitkumarkurmi1999@gmail.com</span></a>
-          <a href="tel:+918652434558">📞 <span>+91 86524 34558</span></a>
-          <a href="tel:+917021810853">📱 <span>+91 70218 10853</span></a>
-          <a href="https://www.linkedin.com/in/ajitkumar-verma-476310240/" target="_blank" rel="noopener">🔗 <span>LinkedIn</span></a>
-        </div>
-        <form class="form reveal" id="contactForm">
-          <input type="text" id="cName" placeholder="Your name" required>
-          <input type="email" id="cEmail" placeholder="Your email" required>
-          <textarea id="cMsg" rows="5" placeholder="Your message" required></textarea>
-          <button class="btn primary" type="submit">Send message</button>
+        <form class="card form tone-3 reveal">
+          <h3>Send a message</h3>
+          <label>Your name <input name="name" autocomplete="name" required></label>
+          <label>Your email <input type="email" name="email" autocomplete="email" required></label>
+          <label>Subject <input name="subject" value="Portfolio enquiry" required></label>
+          <label>Message <textarea name="message" rows="5" required></textarea></label>
+          <button class="btn primary" type="submit">Write the email <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <p class="note">This opens your email app with the message ready to send.</p>
         </form>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <p>© <span id="year"></span> Ajitkumar Verma | Software Developer</p>
+  <a class="to-top" href="#home" aria-label="Back to top" title="Back to top"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+  <footer class="foot">
+    <div class="wrap">
+      <a class="brand" href="#home"><img src="images/icon.svg" alt="" width="36" height="36"><span>Ajitkumar Verma</span></a>
+      <ul>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="resume.html" target="_blank">CV</a></li>
+        <li><a href="https://www.vistavya.com/" target="_blank" rel="noopener">Vistavya Tech</a></li>
+      </ul>
+      <p>© <span id="year">2026</span> Ajitkumar Verma</p>
+    </div>
   </footer>
-  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
-
-  <script src="js/particles.js"></script>
-  <script src="js/main.js"></script>
+  <script src="js/particles.js?v=3"></script>
+  <script src="js/main.js?v=3"></script>
 </body>
 </html>
